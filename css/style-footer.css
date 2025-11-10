@@ -1,0 +1,26 @@
+footer {
+  margin-left: 2.5em;
+  margin-top: 6em;
+  width: 1290px;
+  height: 70px;
+  text-align: center;
+  
+}
+
+.game-buttons button{
+  font-family: Mulish, Arial;
+  font-size: 2rem;
+  background-color: rgb(90, 88, 88);
+  color: whitesmoke;
+  margin-left: 16px;
+  padding: 1rem 3rem;
+  border: 2px solid whitesmoke;
+  border-radius: 25px;
+  opacity: 0.7;
+  transition: all 0.3s ease;
+}
+
+.game-buttons button:hover {
+  opacity: 1;
+  transform: scale(1.02);
+}

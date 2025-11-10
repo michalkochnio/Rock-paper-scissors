@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock, Paper, Scissors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="./css/style-general.css">
+  <link rel="stylesheet" href="./css/style-header.css">
+  <link rel="stylesheet" href="./css/style-main.css">
+  <link rel="stylesheet" href="./css/style-footer.css">
+  
+</head>
+<body>
+  <header>
+    <h1>Rock, Paper, Scissors</h1>
+  </header>
+  <hr>
+  <main>
+  <!-- Sekcja z wyborem gracza -->
+  <section class="player-options">
+    <div class="image-box">
+      <img class="player-pick-picture" id="rock" src="./img/960px-Rock-paper-scissors_(rock).png" alt="rock">
+      <img class="player-pick-picture" id="paper" src="./img/Rock-paper-scissors_(paper).png" alt="paper">
+      <img class="player-pick-picture" id="scissors" src="./img/Rock-paper-scissors_(scissors).png" alt="scissors">
+    </div>
+  </section>
+
+  <!-- Sekcja wyników i statystyk -->
+  <section class="game-info-container">
+    <div class="game-info-stats">
+      <p class="game-result">Pick an option</p>
+      <p class="picks">- vs. - (CPU)</p>
+      <p class="game-stats">Wins: 0, Losses: 0, Ties: 0</p>
+    </div>
+    
+    <!-- Historia ostatnich gier -->
+    <div class="last-games-list">
+      <h3>Last 5 games</h3>
+      <ul id="listOfGames"></ul>
+    </div>
+  </section>
+</main>
+  <footer>
+     <div class="game-buttons">
+      <button id="startGame">Play</button>
+      <button id="resetStats">Reset</button>
+    </div>
+  </footer>
+ <script src="./JS-code/main.js"></script>
+</html>
